@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+.env.local
+
+# Uploads & Generated
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/invitations/*
+!backend/invitations/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+frontend/dist/
+
+# Database
+*.db
+*.sqlite
+
